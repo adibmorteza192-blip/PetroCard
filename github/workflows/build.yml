@@ -1,6 +1,6 @@
 name: Build PetroCard APK
 
-on:
+'on':
   workflow_dispatch:
   push:
     branches:
